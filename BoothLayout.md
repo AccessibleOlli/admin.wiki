@@ -1,7 +1,12 @@
+# Booth Layout
+
 There will literally be 7 projectors in the roof of the Olli bus.   Each thing called a monitor, below, is actually a projected image.  Each is from a separate HDMI feed to an individual projector.   Monitors 4, 5a, 5b, 5c, 6 will all be showing parts of the video.  The "trick" will be to coordinate them so it looks to the person inside the bus, like it is moving down the street.  
+
+[[https://github.com/AccessibleOlli/admin/blob/master/graphics/roller.gif]]
 
 Because we won't be able to install anything on the real projectors on the real bus until the final stages of build, we need to have the ability to fine tune the actual view in a given projection... to make sure they all line up.    We need to be able to take a subset of the 360 view, and map it to an individual projection, which would be a corresponding part of the real life view.  This will all have to align to the sides of the window and such, and so you could imagine, will take a lot of fine tuning. 
 
+[[https://github.com/AccessibleOlli/admin/blob/master/graphics/projectors.gif]]
 
 _(Note, these "Projections" will get english names to be clearer in the JSON)_
 
