@@ -1,6 +1,6 @@
 Welcome to the admin wiki!
 
-## BoothLayout
+## [[BoothLayout]]
 
 ## [Joe's Journal](JoesJournal)
 
