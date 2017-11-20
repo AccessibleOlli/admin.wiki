@@ -1,6 +1,6 @@
 Welcome to the admin wiki!
 
-## [[BoothLayout]]
+## [[BoothExperiences]]
 
 ## [Joe's Journal](JoesJournal)
 
