@@ -1,4 +1,23 @@
-# Booth Layout
+## Personalized experiences
+
+**Brent experience flow:**
+https://docs.google.com/document/d/13SabeY1dz5RbOy6cw6f3wUpeie6t2hYEgQDRyeugyeI/edit
+
+**Alex experience flow:**
+https://realtimeboard.com/app/board/o9J_k0qGe2M=/
+
+## Murals
+
+[Mural Map](https://ibm.ent.box.com/folder/36942862524)
+ 
+[Perry's Software Design Mural](https://app.mural.ly/t/esdoamin2505/m/esdoamin2505/1507173528076/c4b1f5355d81b24d5703e70313e8a42aa7c9754f) 
+- [User Scenario/CES Story Mural](https://app.mural.ly/t/esdoamin2505/m/esdoamin2505/1505356816304/69989c167e29b3e6e9980cc0c5c50aa390481feb)
+- [Rochester Routes Mural](https://app.mural.ly/t/esdoamin2505/m/esdoamin2505/1507325548932/743e3fc31d6bd06f0eeb8f2fb2805ed1cc6d13df) (We are doing Red Route, first one) 
+- [Accessible Olli CES IOT Design Mural](https://app.mural.ly/t/esdoamin2505/m/esdoamin2505/1504785349254/c17afaab18e583ac7ce2a3f8799a2721ccda6db4)
+- [Movement/Orchestration Mural](https://app.mural.ly/t/esdoamin2505/m/esdoamin2505/1507841501631/3749dfc790807399dc19894420a436f9643b2cc5)
+
+
+## Booth Layout
 
 There will literally be 7 projectors in the roof of the Olli bus.   Each thing called a monitor, below, is actually a projected image.  Each is from a separate HDMI feed to an individual projector.   Monitors 4, 5a, 5b, 5c, 6 will all be showing parts of the video.  The "trick" will be to coordinate them so it looks to the person inside the bus, like it is moving down the street.  
 
