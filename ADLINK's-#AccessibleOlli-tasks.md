@@ -1,3 +1,4 @@
+working list for Joe and Moheeb (virgilvox), love your feedback / help with the list
 
 1. Install systems into #AccessibleOlli bus and bus stop.
 1. Assist IBM RIoT Lab in software install and configuration on these systems.
